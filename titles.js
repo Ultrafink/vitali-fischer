@@ -1,0 +1,28 @@
+// Captions under the photos: "file name": "caption".
+// null hides a photo (used here for exact duplicates). update-images.bat never touches this file.
+window.TITLES = {
+  "619994294_18081170297523462_6871163691074499594_n.jpg": "pink-lace",
+  "621624809_17981877920957296_8828076541137157057_n.jpg": "chrome-visor",
+  "625685681_18317758207265002_7629003045070082805_n.jpg": "golden-curls",
+  "648654585_17945401827120449_5130461773789897462_n.jpg": "wind-motion",
+  "652006533_18002536775904888_463250195016415969_n (1).jpg": null,
+  "652006533_18002536775904888_463250195016415969_n.jpg": "pastel-waves",
+  "653661159_18134603821514117_4957580993459286348_n (1).jpg": null,
+  "653661159_18134603821514117_4957580993459286348_n.jpg": "dark-volume",
+  "Foto - Pavlov Pasha @pashapavlov_official Haare und Idee - Vitali Fischer @vitalifischer_hairsty (1).jpg": "midnight-silk",
+  "Foto - Pavlov Pasha @pashapavlov_official Haare und Idee - Vitali Fischer @vitalifischer_hairsty.jpg": "angel",
+  "Haare und  Color-  @vitalifischer_hairstylist_ Visa - @engel_sveta Photo - @richter_andrej Post .jpg": "rainbow-feathers",
+  "Hohloma Hairstylist & Idee- @hairstylist_vitalifischer Visa - @anastasia_mirovaya Foto - @sve_ga (1).jpg": "hohloma-02",
+  "Hohloma Hairstylist & Idee- @hairstylist_vitalifischer Visa - @anastasia_mirovaya Foto - @sve_ga.jpg": "hohloma-01",
+  "Idee &Styling - @vitalifischer_hairstylist_ Visa - @bramiro_make_up Foto - @richter_andrej Post  (1).jpg": "candy-stripes",
+  "Idee &Styling - @vitalifischer_hairstylist_ Visa - @bramiro_make_up Foto - @richter_andrej Post .jpg": "velvet-bob",
+  "Ideen- haare - @vitalifischer_hairstylist_ Assistent haare - @vitalij.lebzak Visa - @ramissa.mua (1).jpg": "scarlet-01",
+  "Ideen- haare - @vitalifischer_hairstylist_ Assistent haare - @vitalij.lebzak Visa - @ramissa.mua.jpg": "scarlet-02",
+  "Ideenq- haare - @vitalifischer_hairstylist_ Assistent haare - @vitalij.lebzak Visa - @ramissa.mu.jpg": "scarlet-03",
+  "LIGEREZA Hairstylist - @hairstylist_vitalifischer Assistent -@tlawrenyuk Visa - @engel_sveta Fot (1).jpg": "ligereza-02",
+  "LIGEREZA Hairstylist - @hairstylist_vitalifischer Assistent -@tlawrenyuk Visa - @engel_sveta Fot (2).jpg": "ligereza-03",
+  "LIGEREZA Hairstylist - @hairstylist_vitalifischer Assistent -@tlawrenyuk Visa - @engel_sveta Fot.jpg": "ligereza-01",
+  "Neues  Bild  von shooten , frisch  und  heiß.Haare und  Color-  @vitalifischer_hairstylist_ Visa.jpg": "neon-dome",
+  "Zhostovo - жостово Dolores  Haarmagazin  Frühlingskollection  2022  @dolores_mag Одна  из самых  (1).jpg": "zhostovo-02",
+  "Zhostovo - жостово Dolores  Haarmagazin  Frühlingskollection  2022  @dolores_mag Одна  из самых .jpg": "zhostovo-01",
+};

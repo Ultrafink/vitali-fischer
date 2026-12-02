@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Vitali Fischer – Hairstylist in Hannover</title>
+  <meta name="description" content="Vitali Fischer – Hairstylist in Hannover. Haare, Color und Styling. Volgersweg 43, 30175 Hannover · 0511 341802.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-intro">
+  <div id="stage">
+    <div id="world"></div>
+  </div>
+
+  <header class="top">
+    <div class="top-side"></div>
+
+    <a class="brand" href="./" aria-label="Vitali Fischer – Hairstylist in Hannover">
+      <img src="logo.svg" alt="" width="36" height="35">
+      <span class="brand-text">
+        <span class="name">Vitali Fischer</span>
+        <span class="role">Hairstylist<span class="city"> · Hannover</span></span>
+      </span>
+    </a>
+
+    <nav class="menu">
+      <div class="pop">
+        <button class="pop-btn" aria-expanded="false" aria-controls="pHours">
+          Öffnungszeiten <i aria-hidden="true"></i>
+        </button>
+        <div class="pop-panel" id="pHours" role="dialog" aria-label="Öffnungszeiten">
+          <div class="row"><span>Dienstag – Freitag</span><b>09:00 – 18:00 Uhr</b></div>
+          <div class="row"><span>Samstag</span><b>09:30 – 13:00 Uhr</b></div>
+          <div class="row note">und nach Terminvereinbarung</div>
+        </div>
+      </div>
+
+      <div class="pop">
+        <button class="pop-btn" aria-expanded="false" aria-controls="pContact">
+          Kontakt <i aria-hidden="true"></i>
+        </button>
+        <div class="pop-panel" id="pContact" role="dialog" aria-label="Kontakt">
+          <a class="row link" href="tel:+49511341802"><span>Telefon</span><b>0511 341802</b></a>
+          <a class="row link" href="https://www.google.com/maps/search/?api=1&amp;query=Volgersweg+43,+30175+Hannover" target="_blank" rel="noopener">
+            <span>Adresse</span><b>Volgersweg 43<br>30175 Hannover</b>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="hud bl" id="hudHint"></div>
+
+  <div class="controls">
+    <button id="zOut" aria-label="Verkleinern">&minus;</button>
+    <div class="z" id="zVal">100%</div>
+    <button id="zIn" aria-label="Vergrößern">+</button>
+  </div>
+
+  <div id="lb" aria-hidden="true">
+    <div class="bg"></div>
+    <img alt="">
+    <button class="nav prev" aria-label="Zurück">&larr;</button>
+    <button class="nav next" aria-label="Weiter">&rarr;</button>
+    <button class="close" aria-label="Schließen">&times;</button>
+    <div class="meta"><span class="t"></span><span class="i"></span></div>
+  </div>
+
+  <!-- intro / loading screen -->
+  <div id="intro" aria-hidden="true">
+    <div class="i-inner">
+      <svg class="i-logo" viewBox="0 0 1050 1030">
+        <defs>
+          <clipPath id="logoClip">
+            <path d="M9 170 L524 1019 L1039 170 L731 170 L525 513 L568 590 L778 258 L890 258 L524 868 L159 258 L295 258 L245 170 Z"/>
+            <path d="M153 11 L526 658 L568 591 L374 258 L529 258 L529 170 L321 170 L271 80 L901 80 L901 11 Z"/>
+          </clipPath>
+          <linearGradient id="shineGrad" x1="0" x2="1" y1="0" y2="0">
+            <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+            <stop offset=".5" stop-color="#fff" stop-opacity=".9"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path class="lw" pathLength="1" d="M9 170 L524 1019 L1039 170 L731 170 L525 513 L568 590 L778 258 L890 258 L524 868 L159 258 L295 258 L245 170 Z"/>
+        <path class="lb" pathLength="1" d="M153 11 L526 658 L568 591 L374 258 L529 258 L529 170 L321 170 L271 80 L901 80 L901 11 Z"/>
+        <g clip-path="url(#logoClip)">
+          <g transform="skewX(-20)"><rect class="shine" x="-420" y="-100" width="320" height="1300" fill="url(#shineGrad)"/></g>
+        </g>
+      </svg>
+      <div class="i-text">
+        <div class="i-name">Vitali Fischer</div>
+        <div class="i-sub">Hairstylist in Hannover</div>
+      </div>
+    </div>
+    <div class="i-bar"><i></i></div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="images.js"></script>
+  <script src="titles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
