@@ -570,6 +570,10 @@
     if (SITE.title) document.title = SITE.title;
     $('#hudHint').textContent = SITE.hint || '';
     cam.x = C.cellW / 2; cam.y = C.cellH / 2;
+    if (vw < 700) {                                   // phones: start zoomed out
+      zoom = targetZoom = clamp(SITE.mobileZoom ?? 0.5, C.zoomMin, C.zoomMax);
+      zVal.textContent = Math.round(zoom * 100) + '%';
+    }
 
     return preload(items);
   }).then(() => { ready = true; tryFinish(); });

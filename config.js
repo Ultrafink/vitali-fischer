@@ -10,6 +10,7 @@ window.SITE = {
   maxScale: 1.0,
   repelRadius: 420,    // cursor push: radius in screen px (0 = off)
   repelForce: 20,      // cursor push: how far cards move, px
+  mobileZoom: 0.5,     // start zoom on phones (1 = 100%)
   overlap: 0.35,       // share of cards that slide onto a neighbour (0 = none, 0.6 = lots)
   drift: true          // cards lag slightly behind when you fling the canvas
 };
