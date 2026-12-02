@@ -137,6 +137,9 @@
     spans[1].textContent = pad(info.n + 1, 3);
     img.alt = info.it.title || '';
     img.onload = () => img.classList.add('ok');
+    img.onerror = () => {                       // thumbnail missing -> use the original
+      if (info.it.thumb && !img.dataset.fb) { img.dataset.fb = 1; img.src = info.it.src; }
+    };
     img.src = info.it.thumb || info.it.src;
     if (intro) {
       const sx = (info.x + info.w / 2 - cam.x) * zoom, sy = (info.y + info.h / 2 - cam.y) * zoom;
